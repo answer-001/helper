@@ -1,0 +1,19 @@
+{
+  "name": "嵌入式面试刷题",
+  "short_name": "面试刷题",
+  "description": "嵌入式、STM32、FreeRTOS、Qt、Linux 面试题练习",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#0f766e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
